@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校園戀愛物語</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Home Page -->
+        <div id="home-screen" class="screen active">
+            <h1>🌸 校園戀愛物語 🌸</h1>
+            <p>一段隨機的相遇，會發展出怎樣的故事？<br>你的每個選擇都會改變結局！</p>
+            <button id="start-btn" class="primary-btn">開始故事</button>
+        </div>
+
+        <!-- Story Page -->
+        <div id="story-screen" class="screen">
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+            <div class="story-card">
+                <p id="story-text">故事內容載入中...</p>
+            </div>
+            <div id="options-container" class="options-container">
+                <!-- Buttons will be injected here -->
+            </div>
+        </div>
+
+        <!-- Ending Page -->
+        <div id="ending-screen" class="screen">
+            <h1 id="ending-title">結局標題</h1>
+            <div class="story-card">
+                <p id="ending-desc">結局描述</p>
+            </div>
+            <button id="restart-btn" class="primary-btn">重新開始故事</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
